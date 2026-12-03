@@ -1,4 +1,4 @@
-const C = 'chililab-v1';
+const C = 'chililab-v2';
 const F = [
   './',
   './index.html',
